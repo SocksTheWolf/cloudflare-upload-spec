@@ -55,6 +55,9 @@
     },
     "typescript-eslint": {
       "minimatch": "^11.0.1"
+    },
+    "eslint": {
+      "cross-spawn": "^7.1.2"
     }
   }
 }
