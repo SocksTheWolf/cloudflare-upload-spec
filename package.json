@@ -53,11 +53,7 @@
     "@actions/http-client": {
       "undici": "^7.30.1"
     },
-    "typescript-eslint": {
-      "minimatch": "^11.0.1"
-    },
-    "eslint": {
-      "cross-spawn": "^7.1.2"
-    }
+    "typescript-eslint": {},
+    "eslint": {}
   }
 }
